@@ -1,3 +1,11 @@
+# Celora v1
+
+Tool interno HH Consultores / Envision Latam.
+
+Ver plan maestro: `/Users/danielpatinovargas/.claude/plans/synthetic-questing-quilt.md`
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
